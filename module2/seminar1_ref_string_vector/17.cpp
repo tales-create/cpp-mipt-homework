@@ -9,12 +9,6 @@ std::vector<std::vector<std::size_t>> calculate_word_lengths(const std::string& 
     std::ifstream file(filename);
     std::vector<std::vector<std::size_t>> result;
 
-    if (!file.is_open())
-    {
-        std::cerr << "Error opening file" << std::endl;
-        return result;
-    }
-
     std::string line;
 
     while (std::getline(file, line))
